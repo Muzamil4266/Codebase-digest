@@ -1,4 +1,4 @@
-# repo-distill
+# Codebase-Digest
 
 **Turn any large code project into a clean, lightweight summary file (~100 KB) so AI tools like Claude, ChatGPT, and Gemini can understand your entire codebase at once.**
 
